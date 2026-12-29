@@ -26,4 +26,59 @@
   justify-content: space-between;
   gap: 80px;
   width: 100%;
+
+  .content {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .image-wrapper {
+    flex: 0 0 320px;
+    max-width: 320px;
+
+    .about-me-img {
+      display: block;
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+    }
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .about-container {
+    padding: 40px 0 60px;
+
+    .head {
+      margin-bottom: 24px;
+    }
+  }
+
+  .about-section {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 32px;
+
+    .content {
+      width: 100%;
+    }
+
+    .image-wrapper {
+      flex: none;
+      width: 100%;
+      max-width: 280px;
+      margin: 0 auto;
+    }
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .about-container {
+    padding-top: 24px;
+    padding-bottom: 40px;
+  }
+
+  .about-section {
+    gap: 24px;
+  }
 }
