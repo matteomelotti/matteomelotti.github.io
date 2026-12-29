@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkmatteo_melotti_portfolio=self.webpackChunkmatteo_melotti_portfolio||[]).push([[678],{6558:function(e,t,l){l.r(t);var o=l(7294);t.default=()=>o.createElement("main",null,o.createElement("h1",null,"Portfolio test"),o.createElement("p",null,"If you can read this, Gatsby is rendering correctly."))}}]);
+//# sourceMappingURL=component---src-pages-index-js-9a5ee9932a8b95640093.js.map
