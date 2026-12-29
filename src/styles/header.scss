@@ -1,55 +1,120 @@
-.header-wrapper {
-  width: 80vw;
-  margin-top: 10vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+.hero-section {
+  background: #ffffff;
+  padding: 110px 24px 10px;
+}
 
-  h2 {
-    font-size: 1rem;
-    text-align: center;
-    @include media(">=phone", "<lgphone") {
-      font-size: 14px;
-    }
-    @include media(">=lgphone", "<tablet") {
-      font-size: 16px;
-    }
-    @include media(">=tablet", "<desktop") {
-      font-size: 16px;
+.hero-container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+
+  .hero-eyebrow {
+    display: inline-block;
+    color: #3478f6;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 28px;
+  }
+
+  h1 {
+    color: #172b4d;
+    font-size: clamp(42px, 6vw, 72px);
+    line-height: 1.12;
+    letter-spacing: -3px;
+    font-weight: 700;
+    margin: 0;
+    max-width: 850px;
+
+    span {
+      color: #3478f6;
     }
   }
-  .heading-wrapper {
+
+  .hero-description {
+    max-width: 650px;
+    margin: 30px 0;
+    color: #64748b;
+    font-family: "Open Sans", sans-serif;
+    font-size: 17px;
+    line-height: 1.8;
+  }
+
+  .hero-actions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-top: 32px;
+
+    a {
+      display: inline-block;
+      padding: 13px 20px;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.2s ease;
+    }
+
+    .primary-btn {
+      background: #3478f6;
+      color: #ffffff;
+
+      &:hover {
+        background: #2463d5;
+        transform: translateY(-2px);
+      }
+    }
+
+    .secondary-btn {
+      color: #172b4d;
+      border: 1px solid #dce3ed;
+
+      &:hover {
+        border-color: #3478f6;
+        color: #3478f6;
+      }
+    }
+  }
+
+  .hero-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 65px;
+
+    span {
+      padding: 8px 13px;
+      background: #f3f6fb;
+      border: 1px solid #e8edf5;
+      border-radius: 5px;
+      color: #526174;
+      font-size: 12px;
+      font-weight: 500;
+    }
+  }
+}
+
+@media (max-width: 600px) {
+  .hero-section {
+    padding: 85px 20px 70px;
+  }
+
+  .hero-container {
     h1 {
-      font-size: 2rem;
-      text-align: center;
-      line-height: 20px;
-      @include media(">=phone", "<lgphone") {
-        font-size: 1.5rem;
-        line-height: 10px;
-      }
-      @include media(">=lgphone", "<tablet") {
-        font-size: 1.5rem;
-        line-height: 10px;
-      }
-      @include media(">=tablet", "<desktop") {
-        font-size: 2.5rem;
-      }
+      letter-spacing: -2px;
     }
-  }
-  p {
-    text-align: center;
-    overflow: hidden;
-    @include media(">=phone", "<lgphone") {
-      font-size: 12px;
-      width: 100%;
+
+    .hero-description {
+      font-size: 15px;
     }
-    @include media(">=lgphone", "<tablet") {
-      font-size: 12px;
-      width: 100%;
+
+    .hero-tech {
+      margin-top: 45px;
     }
-    @include media(">=tablet", "<desktop") {
-      font-size: 14px;
-      width: 100%;
+
+    .hero-actions {
+      flex-wrap: wrap;
     }
   }
 }

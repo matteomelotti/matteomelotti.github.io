@@ -1,176 +1,218 @@
-.box{
-    margin:15px 0;
-    /* margin-top:50px; */
-}
-.head{
-    display: inline-block;
-    padding:0px 12px;
-    color: rgb(85, 85, 85);
-    margin-bottom: 20px;
-    letter-spacing: 5px;
-    font-size: 14px;
+
+.workContainer {
+  width: 82%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 60px 0;
+  align-items: stretch;
 }
 
-
-.container{
-    /* width: 100%; */
-    display: block;
-    /* margin-top: 30px; */
-    border-radius:3px;
-    padding:0 42px 0 12px;
-    margin-left:40px
-    /* background-color: red; */
-}
-.row:before{
-    content: " ";
-    display: table;
-}
-.row:after {
-    clear: both;
-}
-.row_md_12{
-    display: flex;
-    flex-direction: column;
-}
-.timeline_centered {
-    z-index: 1;
-    position: relative;
-    margin-bottom: 30px;
-}
-.timeline_centered:before {
-    content: '';
-    position: absolute;
-    display: block;
-    width: 4px;
-    background:#f3f2f7;
-    top: 20px;
-    z-index: -1;
-    bottom: 20px;
-    margin-left: 19px;
-}
-.timeline_entry {
-    margin-bottom: 10px;
-    clear: both;
-}
-.timeline_icon {
-    display: block;
-    width: 40px;
-    font-size:20px;
-    height: 40px;
-background-color: #f9bf3f;
-    -webkit-border-radius: 50%;
-    -moz-border-radius: 50%;
-    -ms-border-radius: 50%;
-    border-radius: 50%;
-    text-align: center;
-    -moz-box-shadow: 0 0 0 5px #f2f3f7;
-    -webkit-box-shadow: 0 0 0 5px #f2f3f7;
-    box-shadow: 0 0 0 5px #f2f3f7;
-    line-height: 35px;
-    float: left;
-}
-.timeline_icon_2 {
-    background: #DE1DB4;
-}
-.timeline_icon_5 {
-    background: #00ffff;
+.head {
+  display: inline-block;
+  color: #3978c9;
+  margin-bottom: 48px;
+  letter-spacing: 5px;
+  font-size: 14px;
+  font-weight: 700;
 }
 
-.timeline_icon_4{
-    background: #ff0040;
+.timeline,
+.educationTimeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  padding-left: 44px;
 }
 
-.timeline_entry_inner {
-    position: relative;
-    top:0px;
-    margin-left: 11.5px;
-    
-}
-.timeline_icon_3 {
-    display: block;
-    width: 20px;
-    font-size:20px;
-    height: 20px;
-    background: #fff;
-    -webkit-border-radius: 50%;
-    -moz-border-radius: 50%;
-    -ms-border-radius: 50%;
-    border-radius: 50%;
-    text-align: center;
-    -moz-box-shadow: 0 0 0 5px #f2f3f7;
-    -webkit-box-shadow: 0 0 0 5px #f2f3f7;
-    box-shadow: 0 0 0 5px #f2f3f7;
-    line-height: 35px;
-    float: left;
+.timeline::before,
+.educationTimeline::before {
+  content: "";
+  position: absolute;
+  left: 10px;
+  top: 20px;
+  bottom: 20px;
+  width: 3px;
+  background: #dce5f0;
 }
 
-/* .heading {  
-    font-size: 18px;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 5px;
-    line-height: 1.8;
-} */
-.label {
-    position: relative;
-    background: #f2f3f7;
-    padding: 1.5em;
-    margin-left: 60px;
-}
-.label h2 {
-    font-size: 20px;
-    font-family: "Quicksand", Arial, sans-serif;
-    font-weight: 500;
-    margin: 0 0 30px 0;
-    color:#000;
-}
-.label h2 span {
-    -webkit-opacity: .4;
-    -moz-opacity: .4;
-    opacity: .4;
-    -ms-filter: alpha(opacity=40);
-    filter: alpha(opacity=40);
-    font-size: 16px;
+.timelineEntry,
+.educationEntry {
+  position: relative;
 }
 
-.label p {
-    margin-bottom: 1.5em;
-    
-    /* margin-left: 200px; */
-   
+.timelineIcon,
+.educationIcon {
+  position: absolute;
+  left: -44px;
+  top: 8px;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #3978c9;
+  color: white;
+  border: 4px solid #fff;
+  box-sizing: content-box;
+  z-index: 1;
 }
 
-p>a{
-    text-decoration: none;
-    color:inherit;
+.educationIcon {
+  background: #64748b;
 }
 
-a:hover{
-color:rgb(121, 189, 252);
-text-decoration: none;
+.card,
+.educationCard {
+  padding: 36px 44px;
+  border: 1px solid #dce3ec;
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: 0 4px 18px rgba(20, 40, 70, 0.05);
 }
 
-@keyframes text{
-    from{transform: translateX(-30px);
-        opacity:0.1;
-    }
-    /* to{opacity: 1;} */
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.cardHeader h3 {
+  margin: 0;
+  font-size: 25px;
+  font-weight: 700;
+  color: #172b4d;
+}
+
+.cardHeader h3 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.cardHeader h3 a:hover {
+  color: #3978c9;
+}
+
+.role {
+  margin: 10px 0 0;
+  color: #3978c9;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.period {
+  color: #64748b;
+  font-size: 15px;
+  white-space: nowrap;
+}
+
+.description {
+  margin: 28px 0 20px;
+  color: #475569;
+  line-height: 1.8;
+  font-size: 16px;
+}
+
+.highlights {
+  padding-left: 22px;
+  margin: 20px 0;
+  color: #475569;
+  line-height: 1.9;
+}
+
+.highlights li {
+  padding-left: 4px;
+  margin-bottom: 8px;
+}
+
+.highlights li::marker {
+  color: #3978c9;
+}
+
+.technologies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.technologies span {
+  padding: 8px 13px;
+  border-radius: 7px;
+  color: #285d9f;
+  background: #edf4fc;
+  border: 1px solid #d8e7f8;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.educationSection {
+  margin-top: 90px;
+}
+
+.sectionHeading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 32px;
+  color: #172b4d;
+}
+
+.sectionHeading svg {
+  color: #64748b;
+  font-size: 24px;
+}
+
+.sectionHeading h2 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.educationTimeline {
+  gap: 20px;
+}
+
+.educationCard {
+  padding: 28px 36px;
+}
+
+.educationCard .description {
+  margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+  .workContainer {
+    width: 90%;
+    padding: 70px 0;
   }
 
-  
-  @media (max-width:992px){
-    .box{
-        /* text-align: center; */
-    }
-    .container {
-        padding:0 20px 0 8px;
-        margin-left:0px
-    }
-}
+  .timeline,
+  .educationTimeline {
+    padding-left: 32px;
+  }
 
-@media (max-width:440px){
-    .container{
-        padding:0 8px 0 16px;
-        margin-left:0
-    }
+  .timelineIcon,
+  .educationIcon {
+    left: -32px;
+  }
+
+  .card,
+  .educationCard {
+    padding: 24px;
+  }
+
+  .cardHeader {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .cardHeader h3 {
+    font-size: 21px;
+  }
+
+  .period {
+    white-space: normal;
+  }
 }

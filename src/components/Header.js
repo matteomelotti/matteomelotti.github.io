@@ -1,59 +1,48 @@
-import React from 'react';
-import { Fade } from 'react-awesome-reveal';
-
-import data from '../yourdata';
+import React from "react";
 
 const Header = () => {
   return (
-    <div className="section" id="home">
-      <div className="container">
-        <div className="header-wrapper">
-          <Fade bottom>
-            <h2>
-              Hi, I'm {data.name}{' '}
-              <span role="img" aria-label="Emoji">
-                👋
-              </span>
-            </h2>
-          </Fade>
-          <Fade cascade>
-            <div className="heading-wrapper">
-              <h1>
-                {data.headerTagline[0]
-                  ? data.headerTagline[0]
-                  : 'Building digital'}
-              </h1>
-              <h1>
-                {' '}
-                {data.headerTagline[1]
-                  ? data.headerTagline[1]
-                  : 'products, brands'}
-              </h1>
-              <h1>
-                {' '}
-                {data.headerTagline[2]
-                  ? data.headerTagline[2]
-                  : 'and experience'}
-              </h1>
-            </div>
-          </Fade>
-          <Fade cascade>
-            <h2>{data.headerParagraph}</h2>
-          </Fade>
-          <Fade cascade>
-            <a
-              href={`mailto:${
-                data.contactEmail
-                  ? data.contactEmail
-                  : 'matteo.melotti11@gmail.com'
-              }`}
-            >
-              <p className="primary-btn">CONNECT WITH ME</p>
-            </a>
-          </Fade>
+    <section className="hero-section" id="home">
+      <div className="hero-container">
+        <span className="hero-eyebrow">
+          FULL STACK SOFTWARE ENGINEER · VERONA, ITALY
+        </span>
+
+        <h1>
+          Hi, I'm Matteo.
+          <br />I build <span>digital products</span>.
+        </h1>
+
+        <p className="hero-description">
+          Software developer with 10 years of experience building web and mobile
+          applications. Passionate about technology, software engineering and
+          exploring the possibilities of AI.
+        </p>
+
+        <div className="hero-actions">
+          <a href="#work" className="primary-btn">
+            Explore my experience
+          </a>
+
+          <a
+            href="https://www.linkedin.com/in/matteo-melotti/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="secondary-btn"
+          >
+            LinkedIn ↗
+          </a>
+        </div>
+
+        <div className="hero-tech">
+          <span>TypeScript</span>
+          <span>Node.js</span>
+          <span>React</span>
+          <span>React Native</span>
+          <span>AWS</span>
         </div>
       </div>
-    </div>
+    </section>
   );
 };
 

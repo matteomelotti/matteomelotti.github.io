@@ -1,21 +1,15 @@
-import React from 'react';
-import { Fade } from 'react-awesome-reveal';
+import React from "react";
 
-import data from '../yourdata';
+import data from "../yourdata";
 
 const Footer = () => {
   return (
     <div className="section" id="contact">
       <div className="container">
         <div className="footer-container">
-          <Fade bottom cascade>
-            <h1>Contact</h1>
-            <h2>{data.contactSubHeading}</h2>
-          </Fade>
-          <a
-            className="email-link"
-            href={`mailto:${data.contactEmail}`}
-          >
+          <h1>Contact</h1>
+          <h2>{data.contactSubHeading}</h2>
+          <a className="email-link" href={`mailto:${data.contactEmail}`}>
             {data.contactEmail}
           </a>
           <div className="social-icons">

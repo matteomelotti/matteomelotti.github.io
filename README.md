@@ -9,21 +9,20 @@
 
 ## 🚀 Quick start
 
-1.  **Create a Gatsby site.**
+1.  **Install dependencies from the project root.**
 
-    Use the Gatsby CLI to create a new site, specifying the minimal starter.
+    Use the project's Node version. The environment variable makes `sharp`
+    use its bundled `libvips` instead of compiling against a system installation.
 
     ```shell
-    # create a new Gatsby site using the minimal starter
-    npm init gatsby
+    nvm install
+    nvm use
+    SHARP_IGNORE_GLOBAL_LIBVIPS=1 npm ci
     ```
 
 2.  **Start developing.**
 
-    Navigate into your new site’s directory and start it up.
-
     ```shell
-    cd my-gatsby-site/
     npm run develop
     ```
 

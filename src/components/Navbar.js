@@ -1,28 +1,24 @@
-import React from "react"
-import scrollTo from "gatsby-plugin-smoothscroll"
+import React from "react";
+
 const Navbar = () => {
   return (
-    <div className="section">
-      <div className="container">
-        <div className="navbar-wrapper">
-          <div
-            role="button"
-            onClick={() => scrollTo("#home")}
-            onKeyDown={() => scrollTo("#home")}
-            className="name"
-            tabIndex={0}
-          >
-            Portfolio.
-          </div>
-          <div className="links-wrapper">
-            <button onClick={() => scrollTo("#about")}>About</button>
-            <button onClick={() => scrollTo("#work")}>Work</button>
-            <button onClick={() => scrollTo("#contact")}>Contact</button>
-          </div>
-        </div>
-      </div>
-    </div>
-  )
-}
+    <header className="site-header">
+      <nav className="navbar-wrapper" aria-label="Main navigation">
+        <a href="#home" className="name">
+          Matteo Melotti<span>.</span>
+        </a>
 
-export default Navbar
+        <div className="links-wrapper">
+          <a href="#about">About</a>
+          <a href="#work">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact" className="contact-link">
+            Contact
+          </a>
+        </div>
+      </nav>
+    </header>
+  );
+};
+
+export default Navbar;
